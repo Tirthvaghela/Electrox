@@ -1,0 +1,44 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+/* ===============================
+   DESIGN TOKENS — ELECTROX THEME
+================================ */
+
+:root {
+  --navy: #14213D;
+  --royal-blue: #2E5EAA;
+  --mint-green: #06D6A0;
+  --cyan-accent: #38b2ac;
+  --soft-orange: #FCA311;
+  --background: #F8FAFC;
+  --text: #14213D;
+  --red: #E8204F;
+}
+
+body {
+  font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  background-color: var(--background);
+  color: var(--text);
+}
+
+h1, h2, h3 {
+  letter-spacing: -0.02em;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.animate-fadeIn {
+  animation: fadeIn 0.2s ease-out;
+}
